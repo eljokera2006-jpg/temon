@@ -1,9 +1,11 @@
-const CACHE = 'temon-v5';
+const CACHE = 'temon-v7';
 const ASSETS = [
   './index.html',
   './style.css',
   './script.js',
   './manifest.json',
+  './logo.png',
+  './apple-touch-icon.png',
   './icon-192.png',
   './icon-512.png',
   './content_adj.js',
