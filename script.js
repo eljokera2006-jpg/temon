@@ -4044,8 +4044,14 @@ function revealAll() {
 
 function go(page) {
   const fn = PAGES[page] || renderHome;
+  const v = document.getElementById('view');
+  if (v) {
+    v.classList.remove('page-in');
+    void v.offsetWidth;
+  }
   fn();
   revealAll();
+  if (v) v.classList.add('page-in');
   $$('.nav-item').forEach(i => i.classList.toggle('active', i.dataset.page === page));
   document.getElementById('sidebar').classList.remove('open');
   window.scrollTo({ top: 0, behavior: 'smooth' });
