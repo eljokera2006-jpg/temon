@@ -607,6 +607,7 @@ if (typeof VOCAB_MORE4 !== 'undefined') {
 }
 if (typeof VOCAB_EXTRA3 !== 'undefined') THEMES.push(...VOCAB_EXTRA3);
 if (typeof VOCAB_EXTRA4 !== 'undefined') THEMES.push(...VOCAB_EXTRA4);
+if (typeof VOCAB_EXTRA5 !== 'undefined') THEMES.push(...VOCAB_EXTRA5);
 if (typeof VERBS2 !== 'undefined') VERBS.push(...VERBS2);
 if (typeof ADJECTIVES2 !== 'undefined') ADJECTIVES.push(...ADJECTIVES2);
 

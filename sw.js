@@ -1,4 +1,4 @@
-const CACHE = 'temon-v2';
+const CACHE = 'temon-v3';
 const ASSETS = [
   './index.html',
   './style.css',
@@ -21,6 +21,7 @@ const ASSETS = [
   './content_vocab2.js',
   './content_vocab3.js',
   './content_vocab4.js',
+  './content_vocab5.js',
   './content_web.js',
   './content_writing.js'
 ];
